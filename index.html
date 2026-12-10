@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coordenação e Seletividade</title>
     
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Open+Sans:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
     <script async src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <script>
@@ -38,7 +38,7 @@
             --c-icfttrafo: #4F46E5;
         }
 
-- { box-sizing: border-box; margin: 0; padding: 0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Open Sans', sans-serif; background-color: var(--bg-gray); color: var(--text-main); line-height: 1.35; padding-bottom: 30px; }
 
         header { background-color: var(--copel-orange); color: white; padding: 0 2rem; height: 55px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 8px rgba(0,0,0,0.15); position: sticky; top: 0; z-index: 100; }
@@ -188,114 +188,1192 @@
     .leg-item{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border:1px solid transparent;border-radius:6px;background:transparent;cursor:pointer;font-size:11px;line-height:16px;color:#334155;white-space:nowrap}
         .leg-item:hover{background:#F1F5F9;border-color:#CBD5E1}
         .leg-item.off{opacity:.4;text-decoration:line-through}
-        .btn-importar{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;padding:10px 14px;border:none;border-radius:10px;background:linear-gradient(135deg,#FF7A1A,#FF6B00);color:#fff;font-weight:800;font-size:13px;letter-spacing:.2px;cursor:pointer;box-shadow:0 4px 12px rgba(255,107,0,.3);transition:transform .15s,box-shadow .15s}
+        .btn-importar{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:8px;padding:8px 12px;border:none;border-radius:10px;background:linear-gradient(135deg,#FF7A1A,#FF6B00);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.2px;cursor:pointer;box-shadow:0 4px 12px rgba(255,107,0,.3);transition:transform .15s,box-shadow .15s}
         .btn-importar:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(255,107,0,.4)}
         .btn-importar:active{transform:none;box-shadow:0 2px 6px rgba(255,107,0,.3)}
         .leg-faixa{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;font-size:11px;color:#64748B}
         .leg-faixa i{width:12px;height:12px;border-radius:3px;display:inline-block}
 
-        /* ===== TEMA MODERNO COPEL (laranja e branco) ===== */
-        :root { --copel-orange:#FF6B00; --copel-orange-dark:#E05D00; --bg-gray:#F6F7F9; --border-color:#E5E8EE; --yellow-input:#FFF8F2; --yellow-border:#FFD3B3; --radius:14px; --shadow-sm:0 1px 2px rgba(16,24,40,.04),0 4px 14px rgba(16,24,40,.05); --ring:0 0 0 3px rgba(255,107,0,.18); }
-        body { font-family:'Inter','Open Sans',system-ui,sans-serif; background:var(--bg-gray); color:#1F2937; }
-        header { background:linear-gradient(135deg,#FF7A1A 0%,#FF6B00 55%,#F25C00 100%); height:60px; box-shadow:0 4px 18px rgba(255,107,0,.28); }
-        .header-title { font-size:1.05rem; letter-spacing:.2px; }
-        .badge-sistema { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35); }
-        .nav-tabs { background:transparent; border:none; box-shadow:none; max-width:1450px; margin:0 auto; padding:14px 1rem 0; gap:8px; }
-        .tab-btn { padding:9px 18px; border-radius:999px; background:#fff; border:1px solid var(--border-color); color:#64748B; font-size:.82rem; }
-		.btn-reset-top { margin-left:auto; display:inline-flex; align-items:center; gap:6px; color:#DC2626; border-color:#FECACA; }
-        .btn-reset-top:hover { background:#FEF2F2; color:#B91C1C; border-color:#FCA5A5; }
-        .tab-btn:hover { color:var(--copel-orange); border-color:#FFC9A1; }
-        .tab-btn.active { background:var(--copel-orange); color:#fff; border-color:var(--copel-orange); box-shadow:0 4px 12px rgba(255,107,0,.3); }
-        .card { border-radius:var(--radius); border:1px solid var(--border-color); box-shadow:var(--shadow-sm); padding:1.1rem 1.2rem; }
-        .card-header { border-bottom:1px solid #F1F3F7; padding-bottom:.6rem; }
-        .category-accent { width:4px; height:18px; border-radius:4px; background:linear-gradient(180deg,#FF8A3D,#FF6B00); }
-        .card-title { font-size:.8rem; letter-spacing:.06em; color:#111827; }
-        .tbl-clean td:first-child { white-space:nowrap; }
-        .tbl-clean th { background:#FFF4EB; color:#7C3A0A; border-bottom:1px solid #FFE0CC; }
-        table.tbl-dados { border-collapse:separate; border-spacing:0; border:1px solid var(--border-color); border-radius:12px; overflow:hidden; }
-        table.tbl-dados th { background:#FFF4EB; color:#7C3A0A; border:none; border-bottom:1px solid #FFE0CC; border-right:1px solid #FFE9DA; }
-        table.tbl-dados td { border:none; border-bottom:1px solid #F1F3F7; border-right:1px solid #F5F6F9; }
-        table.tbl-dados tbody tr:hover td { background:#FFFAF6; }
-        input.in-yellow, select.in-yellow { background:var(--yellow-input); border:1px solid var(--yellow-border); border-radius:8px; padding:5px 9px; }
-        input.in-yellow:focus, select.in-yellow:focus { border-color:var(--copel-orange); box-shadow:var(--ring); background:#fff; }
-        .read-only-val { background:#F3F4F6 !important; border-radius:8px; }
-        .card-summary-box { background:transparent; border:none; padding:0; gap:14px; box-shadow:none; }
-        .summary-item { border-radius:12px; box-shadow:0 1px 2px rgba(16,24,40,.04); }
-        .btn { border-radius:10px; background:linear-gradient(135deg,#FF7A1A,#FF6B00); box-shadow:0 4px 12px rgba(255,107,0,.25); padding:10px 18px; }
-        .btn:hover { background:linear-gradient(135deg,#FF6B00,#E05D00); transform:translateY(-1px); }
-        .btn-secondary { background:#fff; color:#475569; border:1px solid var(--border-color); box-shadow:none; }
-        .btn-secondary:hover { background:#F8FAFC; transform:none; }
-        .btn-add { border-radius:8px; background:#FFF1E6; color:#C2410C; border:1px solid #FFD3B3; }
-        .btn-add:hover { background:#FFE4CF; }
-        .btn-remove { border-radius:8px; }
-        footer { color:#94A3B8; }
-        #tabGrafico aside, #tabGrafico main { border-radius:16px; border-color:var(--border-color); box-shadow:var(--shadow-sm); }
-        #tabGrafico aside input, #tabGrafico aside select { border-radius:8px; }
-        #tabGrafico aside input:focus, #tabGrafico aside select:focus { outline:none; border-color:var(--copel-orange); box-shadow:var(--ring); }
+        /* ===== NOVA IDENTIDADE VISUAL 2.0 — TEMA DO RELATÓRIO COPEL (Laranja à Esquerda + Azul Petróleo/Marinho à Direita) ===== */
+        :root {
+            --copel-orange: #FF6B00;
+            --copel-orange-dark: #EA580C;
+            --copel-blue-dark: #022B4B;
+            --copel-blue-mid: #063963;
+            --copel-blue-soft: #DCE6F1;
+            --copel-blue-ice: #E8EEF5;
+            --bg-gray: #EDF2F7;
+            --card-bg: #FFFFFF;
+            --border-color: #CBD5E1;
+            --yellow-input: #FFFBEB;
+            --yellow-border: #F59E0B;
+            --radius: 12px;
+            --shadow-sm: 0 2px 6px rgba(2, 43, 75, 0.05), 0 8px 22px rgba(2, 43, 75, 0.05);
+            --shadow-hover: 0 4px 12px rgba(2, 43, 75, 0.08), 0 12px 28px rgba(2, 43, 75, 0.09);
+            --ring: 0 0 0 3px rgba(255, 107, 0, 0.22);
+            --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        }
 
-        /* identidade por equipamento (mesma cor da curva no gráfico) */
-        .eq-card { background:#fff; border:1px solid var(--border-color); border-left:5px solid var(--id); border-radius:12px; padding:10px 12px; margin-bottom:12px; box-shadow:0 1px 2px rgba(16,24,40,.04); }
-        .eq-nome { color:var(--id-txt); font-weight:700; }
-        .eq-dot { background:var(--id); }
-        .eq-btn { background:var(--id-bg); color:var(--id-txt); border:1px solid var(--id-bd); border-radius:8px; padding:4px 10px; font-size:11px; font-weight:700; transition:all .15s; }
-        .eq-btn:hover { background:var(--id); color:#fff; border-color:var(--id); }
-        .eq-select { border:1px solid var(--id) !important; border-radius:8px; padding:5px 8px; background:var(--id-bg); color:var(--id-txt); }
-        #tabGrafico aside .eq-select:focus { border-color:var(--id) !important; box-shadow:0 0 0 3px var(--id-bd); }
+        body {
+            font-family: 'Inter', 'Open Sans', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-gray);
+            background-image:
+                radial-gradient(at 0% 0%, rgba(255, 107, 0, 0.07) 0px, transparent 42%),
+                radial-gradient(at 100% 0%, rgba(4, 56, 96, 0.09) 0px, transparent 48%),
+                radial-gradient(#CBD5E1 0.75px, transparent 0.75px);
+            background-size: 100% 100%, 100% 100%, 22px 22px;
+            background-attachment: fixed;
+            color: #1E293B;
+            -webkit-font-smoothing: antialiased;
+        }
 
-        /* janelas de ajuste: cor do equipamento */
-        .modal-id .m-head { background:var(--id-bg) !important; border-bottom:2px solid var(--id) !important; }
-        .modal-id .m-title, .modal-id .id-txt { color:var(--id-txt) !important; }
-        .modal-id .id-border { border-color:var(--id) !important; }
-        .modal-id .m-apply { background:var(--id); transition:filter .15s; }
-        .modal-id .m-apply:hover { filter:brightness(.9); }
-        .modal-id input[type=checkbox] { accent-color:var(--id); }
-        .modal-id input:focus, .modal-id select:focus { outline:2px solid var(--id); outline-offset:0; }
-        .curva-btn { display:inline-flex; align-items:center; gap:8px; width:100%; min-width:150px; padding:6px 10px; border:1px solid var(--id-bd); background:var(--id-bg); color:var(--id-txt); border-radius:8px; font-weight:700; cursor:pointer; transition:all .15s; }
-        .curva-btn:hover { border-color:var(--id); box-shadow:0 0 0 3px var(--id-bd); }
-        .curva-lbl { flex:1; text-align:left; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-        .curva-ver { font-size:10px; font-weight:700; opacity:.75; }
-        .curva-grp { position:sticky; top:0; background:var(--id-bg); color:var(--id-txt); font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.05em; padding:4px 10px; border-bottom:1px solid var(--id-bd); }
-        .curva-item { display:block; width:100%; text-align:left; padding:6px 12px; font-size:12px; color:#334155; border:none; border-bottom:1px solid #F1F3F7; background:#fff; cursor:pointer; }
-        .curva-item:hover { background:var(--id-bg); }
-        .curva-item.sel { background:var(--id); color:#fff; font-weight:700; }
-    
-        /* ===== card Validação dos Critérios COPEL ===== */
-        .val-card { background:#fff; border:1px solid var(--border-color); border-radius:12px; box-shadow:0 1px 2px rgba(16,24,40,.04); overflow:hidden; }
-        .val-head { display:flex; align-items:center; gap:8px; padding:10px 12px; border-bottom:1px solid #F1F3F7; font-weight:800; font-size:11px; letter-spacing:.05em; text-transform:uppercase; color:#334155; }
-        .val-head > svg { width:16px; height:16px; flex:none; color:#94A3B8; }
-        .val-card.verde .val-head > svg { color:#16A34A; } .val-card.amarelo .val-head > svg { color:#D97706; } .val-card.vermelho .val-head > svg { color:#DC2626; }
-        .val-badge { margin-left:auto; font-size:10px; font-weight:800; padding:2px 9px; border-radius:999px; text-transform:none; letter-spacing:0; background:#F1F5F9; color:#64748B; white-space:nowrap; }
-        .val-badge.verde { background:#DCFCE7; color:#15803D; } .val-badge.amarelo { background:#FEF3C7; color:#B45309; } .val-badge.vermelho { background:#FEE2E2; color:#B91C1C; }
-        .val-corpo { padding:8px; display:flex; flex-direction:column; gap:6px; }
-        .val-vazio { padding:8px 4px; font-size:11.5px; color:#94A3B8; }
-        .val-ok { padding:10px 12px; border-radius:8px; background:#F0FDF4; border:1px solid #BBF7D0; color:#166534; font-size:12px; font-weight:600; line-height:1.35; }
-        .val-item { display:flex; gap:8px; padding:8px 10px; border-radius:8px; border:1px solid; font-size:11.5px; line-height:1.35; }
-        .val-item.vermelho { background:#FEF2F2; border-color:#FECACA; color:#7F1D1D; }
-        .val-item.amarelo { background:#FFFBEB; border-color:#FDE68A; color:#78350F; }
-        .val-dot { width:8px; height:8px; border-radius:50%; margin-top:5px; flex:none; }
-        .val-item.vermelho .val-dot { background:#DC2626; } .val-item.amarelo .val-dot { background:#F59E0B; }
-        .val-reg { font-size:9.5px; font-weight:800; text-transform:uppercase; letter-spacing:.05em; opacity:.65; }
-        .val-item b { display:block; font-size:12px; margin:1px 0 2px; }
-        .val-item p { margin:0; }
+        /* Cabeçalho Idêntico ao do Relatório: Cunha Laranja Copel à Esquerda + Azul Marinho Profundo à Direita */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: linear-gradient(95deg, #022B4B 0%, #043860 58%, #01223C 100%);
+            height: 64px;
+            padding: 0 2rem 0 0;
+            border-bottom: 3px solid var(--copel-orange);
+            box-shadow: 0 6px 22px rgba(2, 43, 75, 0.28);
+            overflow: hidden;
+        }
+        header::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 248px;
+            background: rgba(255, 138, 61, 0.35);
+            clip-path: polygon(0 0, 100% 0, 84% 100%, 0 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+        .header-brand {
+            display: flex;
+            align-items: center;
+            height: 100%;
+            gap: 14px;
+            position: relative;
+            z-index: 2;
+        }
+        .header-orange-wedge {
+            height: 100%;
+            min-width: 235px;
+            padding: 0 44px 0 2rem;
+            background: linear-gradient(135deg, #FF7A00 0%, #FF6B00 65%, #EA580C 100%);
+            clip-path: polygon(0 0, 100% 0, 84% 100%, 0 100%);
+            display: flex;
+            align-items: center;
+        }
+        .header-logo {
+            height: 38px;
+            width: auto;
+            display: block;
+            filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.16));
+        }
+        .header-logo-fallback {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: #FFFFFF;
+        }
+        .header-titles {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .header-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            color: #FFFFFF;
+            line-height: 1.15;
+        }
+        .header-sub {
+            font-size: 0.71rem;
+            font-weight: 500;
+            color: #CBD5E1;
+            letter-spacing: 0.02em;
+            margin-top: 2px;
+        }
+        .header-badges {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            z-index: 2;
+        }
+        .badge-update {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 107, 0, 0.18);
+            color: #FFBA82;
+            border: 1px solid rgba(255, 122, 26, 0.5);
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 10.5px;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+        .pulse-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #FF7A1A;
+            box-shadow: 0 0 0 0 rgba(255, 122, 26, 0.7);
+            animation: pulseGlow 2s infinite;
+        }
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(255, 122, 26, 0.7); }
+            70% { box-shadow: 0 0 0 6px rgba(255, 122, 26, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 122, 26, 0); }
+        }
+        .badge-sistema {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #FFFFFF;
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+        }
+
+        /* Barra de Navegação Moderna (Combinação Azul Petróleo + Detalhe Laranja) */
+        .nav-tabs {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid #CBD5E1;
+            border-left: 5px solid var(--copel-orange);
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(2, 43, 75, 0.06);
+            max-width: 1418px;
+            margin: 14px auto 4px;
+            padding: 7px 12px;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .tab-btn {
+            padding: 9px 20px;
+            border-radius: 9px;
+            background: transparent;
+            border: 1px solid transparent;
+            color: #334155;
+            font-size: 0.83rem;
+            font-weight: 700;
+            letter-spacing: -0.005em;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .tab-btn:hover {
+            color: var(--copel-blue-dark);
+            background: var(--copel-blue-ice);
+            border-color: #CBD5E1;
+        }
+        .tab-btn.active {
+            background: linear-gradient(135deg, #063963 0%, #022B4B 100%);
+            color: #FFFFFF;
+            border-color: #022B4B;
+            border-bottom: 2.5px solid var(--copel-orange);
+            box-shadow: 0 4px 12px rgba(2, 43, 75, 0.25);
+        }
+
+        .tab-content.active {
+            animation: tabFadeIn 0.22s ease-out;
+        }
+        @keyframes tabFadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cards com Cabeçalho no Estilo dos Banners de Seção do Relatório */
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            padding: 1.1rem 1.25rem;
+            position: relative;
+            transition: box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .card:hover {
+            box-shadow: var(--shadow-hover);
+            border-color: #94A3B8;
+        }
+        .card-header {
+            background: linear-gradient(90deg, #E2E8F0 0%, #EEF2F6 60%, #F8FAFC 100%);
+            border: 1px solid #CBD5E1;
+            border-left: 5px solid var(--copel-orange);
+            border-radius: 8px;
+            padding: 7px 12px;
+            margin-bottom: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .category-accent {
+            display: none;
+        }
+        .card-title {
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: var(--copel-blue-dark);
+        }
+
+        /* Tabelas Limpas e Tabelas Principais no Azul Marinho do Relatório (#063963 -> #032B4B) */
+        .tbl-clean td:first-child { white-space: nowrap; font-weight: 600; color: #1E293B; }
+        .tbl-clean td.val { font-family: var(--font-mono); font-size: 0.82rem; color: var(--copel-blue-dark); }
+        .tbl-clean td input, .tbl-clean td select { font-family: var(--font-mono); }
+        .tbl-clean th {
+            background: var(--copel-blue-soft);
+            color: var(--copel-blue-dark);
+            border-bottom: 2px solid #B8CCE0;
+            font-size: 0.74rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        table.tbl-dados {
+            border-collapse: separate;
+            border-spacing: 0;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(2, 43, 75, 0.04);
+        }
+        table.tbl-dados th {
+            background: linear-gradient(180deg, #063963 0%, #032B4B 100%);
+            color: #FFFFFF;
+            border: none;
+            border-bottom: 2.5px solid var(--copel-orange);
+            border-right: 1px solid rgba(255, 255, 255, 0.14);
+            padding: 9px 8px;
+            font-size: 0.74rem;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+        table.tbl-dados th[style*="background:#FFE6D5"] {
+            background: linear-gradient(180deg, #FF7A00 0%, #EA580C 100%) !important;
+            color: #FFFFFF !important;
+            border-bottom: 2.5px solid #022B4B !important;
+        }
+        table.tbl-dados td {
+            border: none;
+            border-bottom: 1px solid #E2E8F0;
+            border-right: 1px solid #EDF2F7;
+            padding: 7px 6px;
+            font-size: 0.8rem;
+        }
+        table.tbl-dados tbody tr:nth-child(even) td:not(.highlight-src):not([style*="background"]) {
+            background: #F8FAFC;
+        }
+        table.tbl-dados tbody tr:hover td:not(.highlight-src):not([style*="background"]) {
+            background: #EFF6FF;
+        }
+
+        /* Campos Editáveis vs Somente Leitura */
+        input.in-yellow, select.in-yellow {
+            background: var(--yellow-input);
+            border: 1.5px solid #FCD34D;
+            border-radius: 8px;
+            padding: 5px 10px;
+            color: #0F172A;
+            font-family: var(--font-mono);
+            box-shadow: inset 0 1px 2px rgba(245, 158, 11, 0.08);
+            transition: all 0.18s ease;
+        }
+        input.in-yellow:hover, select.in-yellow:hover {
+            border-color: #F59E0B;
+            background: #FEF3C7;
+        }
+        input.in-yellow:focus, select.in-yellow:focus {
+            border-color: var(--copel-orange);
+            box-shadow: var(--ring);
+            background: #FFFFFF;
+        }
+        .read-only-val {
+            background: var(--copel-blue-ice) !important;
+            border: 1px solid #CBD5E1 !important;
+            border-radius: 8px;
+            font-family: var(--font-mono);
+            color: var(--copel-blue-dark) !important;
+        }
+
+        /* KPIs da Aba 2 (Memória de Cálculo) com a estética dos Cards da Página 2 do Relatório */
+        .card-summary-box {
+            background: transparent;
+            border: none;
+            padding: 0;
+            gap: 14px;
+            box-shadow: none;
+        }
+        .summary-item {
+            border-radius: 12px;
+            padding: 13px 12px;
+            border: 1px solid #CBD5E1;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+            box-shadow: 0 2px 6px rgba(2, 43, 75, 0.05);
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .summary-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(2, 43, 75, 0.09);
+        }
+        .summary-label {
+            font-size: 0.69rem;
+            color: #334155;
+            letter-spacing: 0.02em;
+            margin-bottom: 6px;
+        }
+        .summary-val {
+            font-size: 1.22rem;
+            font-family: var(--font-mono);
+            letter-spacing: -0.02em;
+        }
+        .track-badge {
+            border-radius: 999px;
+            padding: 2px 7px;
+            font-size: 0.63rem;
+            letter-spacing: 0.03em;
+        }
+
+        /* Botões Principais e Ações (Laranja Copel & Azul Petróleo) */
+        .btn {
+            border-radius: 10px;
+            background: linear-gradient(135deg, #FF7A00 0%, #FF6B00 60%, #EA580C 100%);
+            box-shadow: 0 4px 14px rgba(255, 107, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            padding: 10px 20px;
+            letter-spacing: 0.01em;
+            transition: all 0.18s ease;
+        }
+        .btn:hover {
+            background: linear-gradient(135deg, #FF6B00 0%, #C2410C 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 18px rgba(255, 107, 0, 0.36);
+        }
+        .btn-secondary {
+            background: #FFFFFF;
+            color: var(--copel-blue-dark);
+            border: 1px solid #CBD5E1;
+            box-shadow: 0 1px 2px rgba(2, 43, 75, 0.05);
+        }
+        .btn-secondary:hover {
+            background: var(--copel-blue-ice);
+            color: var(--copel-blue-dark);
+            border-color: #94A3B8;
+            transform: none;
+        }
+        .btn-add {
+            border-radius: 9px;
+            background: var(--copel-blue-ice);
+            color: var(--copel-blue-mid);
+            border: 1px dashed #93C5FD;
+            padding: 7px 14px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            transition: all 0.15s ease;
+        }
+        .btn-add:hover {
+            background: var(--copel-blue-soft);
+            border-style: solid;
+            border-color: var(--copel-blue-mid);
+        }
+        .btn-remove {
+            border-radius: 7px;
+            background: #FEE2E2;
+            color: #B91C1C;
+            border: 1px solid #FECACA;
+            padding: 4px 9px;
+            transition: all 0.15s ease;
+        }
+        .btn-remove:hover {
+            background: #EF4444;
+            color: #FFFFFF;
+            border-color: #EF4444;
+        }
+
+        /* Botão Gerar Relatório (Split Laranja à Esquerda + Azul Marinho à Direita como o Cabeçalho!) */
+        .btn-importar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            width: 100%;
+            margin-top: 10px;
+            padding: 10px 14px;
+            border: 1px solid #022B4B;
+            border-left: 5px solid var(--copel-orange);
+            border-radius: 10px;
+            background: linear-gradient(100deg, #063963 0%, #022B4B 100%);
+            color: #FFFFFF;
+            font-weight: 800;
+            font-size: 12.5px;
+            letter-spacing: 0.02em;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(2, 43, 75, 0.25);
+            transition: all 0.18s ease;
+        }
+        .btn-importar svg { color: #FF8A3D; transition: transform 0.18s ease; }
+        .btn-importar:hover {
+            background: linear-gradient(100deg, #FF6B00 0%, #EA580C 38%, #043860 100%);
+            border-color: #EA580C;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 18px rgba(2, 43, 75, 0.32);
+        }
+        .btn-importar:hover svg { color: #FFFFFF; transform: scale(1.08); }
+
+        /* Rodapé da Aplicação no Mesmo Estilo do Rodapé do Relatório */
+        footer {
+            max-width: 1418px;
+            margin: 1.5rem auto 0;
+            padding: 0 1rem;
+        }
+        .app-footer-inner {
+            position: relative;
+            background: linear-gradient(90deg, #F8FAFC 0%, #E8EEF5 60%, #F1F5F9 100%);
+            border: 1px solid #CBD5E1;
+            border-radius: 10px;
+            padding: 10px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(2, 43, 75, 0.04);
+        }
+        .app-footer-inner::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 90px;
+            height: 6px;
+            background: linear-gradient(90deg, transparent 0%, #FF7A00 40%, #EA580C 100%);
+        }
+        .app-ft-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 800;
+            color: #EA580C;
+            font-size: 0.8rem;
+            letter-spacing: 0.02em;
+        }
+        .app-footer-inner p {
+            color: var(--copel-blue-dark);
+            font-weight: 600;
+            font-size: 0.75rem;
+            margin: 0;
+        }
+
+        /* Aba 3: Painel Lateral e Área do Coordenograma */
+        #tabGrafico aside, #tabGrafico main {
+            border-radius: 14px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+        #tabGrafico aside > div:first-child {
+            background: linear-gradient(180deg, #E8EEF5 0%, #F8FAFC 100%);
+            border-bottom: 1px solid #CBD5E1;
+        }
+        #tabGrafico aside input, #tabGrafico aside select { border-radius: 8px; }
+        #tabGrafico aside input:focus, #tabGrafico aside select:focus { outline: none; border-color: var(--copel-orange); box-shadow: var(--ring); }
+
+        .leg-item {
+            background: #F8FAFC;
+            border: 1px solid #CBD5E1;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-weight: 600;
+            transition: all 0.15s ease;
+        }
+        .leg-item:hover { background: var(--copel-blue-ice); border-color: #93C5FD; }
+
+        /* Cards Pastel de Níveis na Aba 3 (Mesma Paleta da Página 2 do Relatório!) */
+        .nv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+        .nv-item {
+            background: var(--nv-bg, #FFFFFF);
+            border: 1px solid #CBD5E1;
+            border-left: 4px solid var(--nv);
+            border-radius: 8px;
+            padding: 6px 8px;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 4px;
+            box-shadow: 0 1px 2px rgba(2, 43, 75, 0.04);
+        }
+        .nv-lab { font-size: .62rem; font-weight: 800; color: #1E293B; text-transform: uppercase; line-height: 1.15; white-space: nowrap; letter-spacing: -.01em; }
+        .nv-val { font-size: .85rem; font-weight: 800; font-family: var(--font-mono); color: #0F172A; white-space: nowrap; line-height: 1.15; }
+
+        /* Identidade por equipamento (mesma cor da curva no gráfico) */
+        .eq-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-color);
+            border-left: 5px solid var(--id);
+            border-radius: 11px;
+            padding: 11px 13px;
+            margin-bottom: 11px;
+            box-shadow: 0 2px 5px rgba(2, 43, 75, 0.04);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .eq-card:hover {
+            transform: translateX(2px);
+            box-shadow: 0 4px 12px rgba(2, 43, 75, 0.08);
+        }
+        .eq-nome { color: var(--id-txt); font-weight: 800; }
+        .eq-dot { background: var(--id); box-shadow: 0 0 0 3px var(--id-bg); }
+        .eq-btn { background: var(--id-bg); color: var(--id-txt); border: 1px solid var(--id-bd); border-radius: 8px; padding: 5px 11px; font-size: 11px; font-weight: 700; transition: all .15s; }
+        .eq-btn:hover { background: var(--id); color: #fff; border-color: var(--id); box-shadow: 0 3px 10px rgba(2,43,75,.14); }
+        .eq-select { border: 1.5px solid var(--id) !important; border-radius: 8px; padding: 5px 8px; background: var(--id-bg); color: var(--id-txt); }
+        #tabGrafico aside .eq-select:focus { border-color: var(--id) !important; box-shadow: 0 0 0 3px var(--id-bd); }
+
+        /* Janelas de ajuste: cor do equipamento */
+        .modal-id .m-head { background: var(--id-bg) !important; border-bottom: 2px solid var(--id) !important; }
+        .modal-id .m-title, .modal-id .id-txt { color: var(--id-txt) !important; }
+        .modal-id .id-border { border-color: var(--id) !important; }
+        .modal-id .m-apply { background: var(--id); transition: filter .15s; }
+        .modal-id .m-apply:hover { filter: brightness(.92); }
+        .modal-id input[type=checkbox] { accent-color: var(--id); }
+        .modal-id input:focus, .modal-id select:focus { outline: 2px solid var(--id); outline-offset: 0; }
+        .curva-btn { display: inline-flex; align-items: center; gap: 8px; width: 100%; min-width: 150px; padding: 6px 10px; border: 1px solid var(--id-bd); background: var(--id-bg); color: var(--id-txt); border-radius: 8px; font-weight: 700; cursor: pointer; transition: all .15s; }
+        .curva-btn:hover { border-color: var(--id); box-shadow: 0 0 0 3px var(--id-bd); }
+        .curva-lbl { flex: 1; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .curva-ver { font-size: 10px; font-weight: 700; opacity: .75; }
+        .curva-grp { position: sticky; top: 0; background: var(--id-bg); color: var(--id-txt); font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; padding: 4px 10px; border-bottom: 1px solid var(--id-bd); }
+        .curva-item { display: block; width: 100%; text-align: left; padding: 6px 12px; font-size: 12px; color: #334155; border: none; border-bottom: 1px solid #F1F3F7; background: #fff; cursor: pointer; }
+        .curva-item:hover { background: var(--id-bg); }
+        .curva-item.sel { background: var(--id); color: #fff; font-weight: 700; }
+
+        /* ===== Card Validação dos Critérios COPEL ===== */
+        .val-card { background: #fff; border: 1px solid var(--border-color); border-radius: 12px; box-shadow: 0 2px 6px rgba(2, 43, 75, .05); overflow: hidden; }
+        .val-head { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: var(--copel-blue-ice); border-bottom: 1px solid #CBD5E1; font-weight: 800; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--copel-blue-dark); }
+        .val-head > svg { width: 16px; height: 16px; flex: none; color: #64748B; }
+        .val-card.verde { border-color: #86EFAC; }
+        .val-card.amarelo { border-color: #FCD34D; }
+        .val-card.vermelho { border-color: #FCA5A5; }
+        .val-card.verde .val-head > svg { color: #16A34A; } .val-card.amarelo .val-head > svg { color: #D97706; } .val-card.vermelho .val-head > svg { color: #DC2626; }
+        .val-badge { margin-left: auto; font-size: 10px; font-weight: 800; padding: 2px 9px; border-radius: 999px; text-transform: none; letter-spacing: 0; background: #FFFFFF; color: #475569; white-space: nowrap; }
+        .val-badge.verde { background: #DCFCE7; color: #15803D; } .val-badge.amarelo { background: #FEF3C7; color: #B45309; } .val-badge.vermelho { background: #FEE2E2; color: #B91C1C; }
+        .val-corpo { padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+        .val-vazio { padding: 8px 4px; font-size: 11.5px; color: #94A3B8; }
+        .val-ok { padding: 10px 12px; border-radius: 8px; background: #F0FDF4; border: 1px solid #BBF7D0; color: #166534; font-size: 12px; font-weight: 600; line-height: 1.35; }
+        .val-item { display: flex; gap: 8px; padding: 8px 10px; border-radius: 8px; border: 1px solid; font-size: 11.5px; line-height: 1.35; }
+        .val-item.vermelho { background: #FEF2F2; border-color: #FECACA; color: #7F1D1D; }
+        .val-item.amarelo { background: #FFFBEB; border-color: #FDE68A; color: #78350F; }
+        .val-dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 5px; flex: none; }
+        .val-item.vermelho .val-dot { background: #DC2626; } .val-item.amarelo .val-dot { background: #F59E0B; }
+        .val-reg { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; opacity: .7; }
+        .val-item b { display: block; font-size: 12px; margin: 1px 0 2px; }
+        .val-item p { margin: 0; }
+
+        /* ===== Modal do relatório (Laranja à Esquerda + Azul Marinho à Direita) ===== */
+        .rel-modal-head {
+            background: linear-gradient(105deg, #FF6B00 0%, #EA580C 28%, #043860 55%, #022B4B 100%);
+            border-bottom: 2.5px solid var(--copel-orange);
+            padding: 12px 16px;
+        }
+        .rel-close-btn { color: rgba(255,255,255,0.85); transition: color 0.15s; }
+        .rel-close-btn:hover { color: #FFFFFF; }
+        .rel-field { display: block; margin-bottom: 11px; }
+        .rel-field span { display: block; font-size: 11px; font-weight: 700; color: var(--copel-blue-dark); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.03em; }
+        .rel-field input { width: 100%; border: 1.5px solid #CBD5E1; border-radius: 9px; padding: 8px 11px; font-size: 13.5px; background: #F8FAFC; color: #0F172A; font-weight: 600; transition: all 0.15s ease; }
+        .rel-field input:focus { outline: none; border-color: var(--copel-orange); background: #FFFFFF; box-shadow: var(--ring); }
+        .rel-btns { display: flex; gap: 8px; justify-content: flex-end; margin-top: 10px; padding-top: 8px; border-top: 1px solid #E2E8F0; }
+        @media (max-width: 768px) {
+            .header-sub, .badge-update, header::before { display: none; }
+            .header-orange-wedge { min-width: auto; padding: 0 24px 0 1rem; }
+        }
+
+    /* ===== Relatório (somente impressão) — Design Executivo COPEL ===== */
+    #areaRelatorio { display: none; }
+    @media print {
+        @page { size: A4 landscape; margin: 7mm; }
+        body > *:not(#areaRelatorio) { display: none !important; }
+        html, body { background: #fff !important; padding: 0 !important; margin: 0 !important; }
+        #areaRelatorio { display: block !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    #areaRelatorio {
+        font-family: 'Inter', 'Open Sans', Arial, Helvetica, sans-serif;
+        color: #1E293B;
+        font-size: 8pt;
+        line-height: 1.25;
+    }
+    #areaRelatorio .pg {
+        page-break-after: always;
+        break-after: page;
+        position: relative;
+        min-height: 193mm;
+        max-height: 195mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: #FFFFFF;
+        border: 1px solid #CBD5E1;
+        border-radius: 10px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+    #areaRelatorio .pg:last-child {
+        page-break-after: auto;
+        break-after: auto;
+    }
+    #areaRelatorio .pg-body {
+        padding: 7px 14px 4px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+    #areaRelatorio .pg-body.has-hd {
+        padding-top: 6px;
+    }
+
+    /* Cabeçalho Superior Diagonal Laranja -> Azul Marinho */
+    #areaRelatorio .hd-banner {
+        position: relative;
+        height: 44px;
+        background: linear-gradient(95deg, #022B4B 0%, #043860 60%, #012440 100%);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 16px 0 0;
+        color: #FFFFFF;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+    #areaRelatorio .hd-orange-wedge {
+        position: relative;
+        height: 100%;
+        min-width: 205px;
+        padding: 0 36px 0 16px;
+        background: linear-gradient(135deg, #FF7A00 0%, #FF6B00 65%, #EA580C 100%);
+        clip-path: polygon(0 0, 100% 0, 84% 100%, 0 100%);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        z-index: 2;
+    }
+    #areaRelatorio .hd-orange-accent {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 214px;
+        background: rgba(255, 138, 61, 0.38);
+        clip-path: polygon(0 0, 100% 0, 84% 100%, 0 100%);
+        z-index: 1;
+    }
+    #areaRelatorio .hd-logo-wrap {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+    }
+    #areaRelatorio .hd-logo-img {
+        height: 27px;
+        width: auto;
+        display: block;
+    }
+    #areaRelatorio .hd-logo-fallback {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 800;
+        font-size: 13pt;
+        letter-spacing: 0.5px;
+        color: #FFFFFF;
+    }
+    #areaRelatorio .hd-title {
+        font-size: 11.5pt;
+        font-weight: 700;
+        color: #FFFFFF;
+        letter-spacing: 0.2px;
+        text-align: center;
+        flex: 1;
+        padding: 0 10px;
+    }
+    #areaRelatorio .hd-date {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.26);
+        border-radius: 6px;
+        padding: 4px 10px;
+        font-size: 7.8pt;
+        font-weight: 600;
+        color: #F8FAFC;
+        white-space: nowrap;
+    }
+
+    /* Barra de Título Principal da Página (Cinza Gelo + Barra Laranja + Ícone Documento) */
+    #areaRelatorio .sec-banner {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: linear-gradient(90deg, #E2E8F0 0%, #EEF2F6 55%, #F8FAFC 100%);
+        border: 1px solid #CBD5E1;
+        border-left: 5px solid #FF6B00;
+        border-radius: 6px;
+        padding: 4px 10px;
+        margin: 0 0 5px 0;
+    }
+    #areaRelatorio .sec-banner svg {
+        width: 14px;
+        height: 14px;
+        color: #EA580C;
+        flex-shrink: 0;
+    }
+    #areaRelatorio .sec-banner span {
+        font-size: 9.5pt;
+        font-weight: 800;
+        color: #0F172A;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+    }
+
+    /* Subtítulos da Página 2 */
+    #areaRelatorio .sub-head {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin: 6px 0 4px;
+        font-size: 8.8pt;
+        font-weight: 800;
+        color: #0F172A;
+    }
+    #areaRelatorio .sub-head.orange {
+        color: #EA580C;
+    }
+    #areaRelatorio .sub-head .pill-bar {
+        width: 4px;
+        height: 13px;
+        border-radius: 2px;
+        background: #FF6B00;
+        display: inline-block;
+    }
+    #areaRelatorio .sub-head svg {
+        width: 13px;
+        height: 13px;
+        color: #FF6B00;
+        flex-shrink: 0;
+    }
+
+    /* Tabelas Arredondadas Estilo Card */
+    #areaRelatorio .tbl-wrap {
+        border: 1px solid #CBD5E1;
+        border-radius: 7px;
+        overflow: hidden;
+        margin-bottom: 4px;
+    }
+    #areaRelatorio table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+    #areaRelatorio th, #areaRelatorio td {
+        border: 1px solid #CBD5E1;
+        padding: 2.2px 5px;
+        text-align: center;
+        vertical-align: middle;
+        font-size: 7.6pt;
+    }
+    #areaRelatorio .tbl-wrap table tr:first-child > th,
+    #areaRelatorio .tbl-wrap table tr:first-child > td { border-top: none; }
+    #areaRelatorio .tbl-wrap table tr:last-child > th,
+    #areaRelatorio .tbl-wrap table tr:last-child > td { border-bottom: none; }
+    #areaRelatorio .tbl-wrap table tr > th:first-child,
+    #areaRelatorio .tbl-wrap table tr > td:first-child { border-left: none; }
+    #areaRelatorio .tbl-wrap table tr > th:last-child,
+    #areaRelatorio .tbl-wrap table tr > td:last-child { border-right: none; }
+
+    #areaRelatorio .l { text-align: left !important; padding-left: 8px !important; }
+    #areaRelatorio .r { text-align: right !important; padding-right: 8px !important; }
+    #areaRelatorio .k { font-weight: 800; color: #0F172A; }
+    #areaRelatorio .na { background: #F1F5F9; }
+
+    /* Tabela Protocolo / Consumidor */
+    #areaRelatorio .id-box th {
+        background: #E8EEF5;
+        color: #1E293B;
+        font-weight: 800;
+        width: 18%;
+        font-size: 7.6pt;
+    }
+    #areaRelatorio .id-box td {
+        background: #FFFFFF;
+        color: #0F172A;
+        font-weight: 700;
+        font-size: 8pt;
+    }
+
+    /* Cabeçalhos Azul Marinho (Tabelas da Página 1) */
+    #areaRelatorio .th-navy {
+        background: linear-gradient(180deg, #063963 0%, #032B4B 100%) !important;
+        color: #FFFFFF !important;
+        border-color: #1E4E79 !important;
+        font-weight: 700;
+        font-size: 7.3pt;
+    }
+    #areaRelatorio .th-soft {
+        background: #DCE6F1 !important;
+        color: #0F172A !important;
+        font-weight: 800;
+        font-size: 7.2pt;
+    }
+    #areaRelatorio .th-sub {
+        background: #EDF2F7 !important;
+        color: #1E293B !important;
+        font-weight: 700;
+        font-size: 7pt;
+    }
+    #areaRelatorio .zebra tbody tr:nth-child(even) td:not(.na):not(.lab) {
+        background: #F8FAFC;
+    }
+
+    /* Nota informativa com ícone laranja */
+    #areaRelatorio .info-note {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 6.9pt;
+        color: #475569;
+        margin: 2px 0 4px;
+    }
+    #areaRelatorio .info-dot {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #FF6B00;
+        color: #FFFFFF;
+        font-weight: 800;
+        font-size: 7pt;
+        line-height: 1;
+        flex-shrink: 0;
+    }
+
+    /* 2 Caixas de Correntes (Magnetização/Nominal e Demanda) */
+    #areaRelatorio .metrics-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin: 2px 0 5px;
+    }
+    #areaRelatorio .metric-box {
+        background: #F1F5F9;
+        border: 1px solid #CBD5E1;
+        border-radius: 7px;
+        padding: 3px 10px;
+    }
+    #areaRelatorio .metric-line {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2px 0;
+        border-bottom: 1px solid #E2E8F0;
+        font-size: 7.6pt;
+    }
+    #areaRelatorio .metric-line:last-child { border-bottom: none; }
+    #areaRelatorio .metric-lbl {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 700;
+        color: #1E293B;
+    }
+    #areaRelatorio .metric-lbl svg {
+        width: 12px;
+        height: 12px;
+        color: #0284C7;
+        flex-shrink: 0;
+    }
+    #areaRelatorio .metric-val {
+        font-weight: 800;
+        color: #0F172A;
+        font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Tabela de Ajustes do Relé (Página 1) */
+    #areaRelatorio .lab {
+        font-weight: 800;
+        background: #F1F5F9;
+        color: #0F172A;
+        font-size: 7pt;
+        text-align: left !important;
+        padding-left: 6px !important;
+    }
+    #areaRelatorio .relay-tbl th.th-navy {
+        font-size: 6.7pt;
+        line-height: 1.15;
+        padding: 3px 3px;
+    }
+    #areaRelatorio .relay-tbl td {
+        padding: 3px 4px;
+        font-weight: 600;
+        font-size: 7.4pt;
+    }
+
+    /* Caixa Inferior de Equipamentos com Ícone de Engrenagem (Página 1) */
+    #areaRelatorio .equip-summary-card {
+        display: flex;
+        align-items: stretch;
+        width: 54%;
+        border: 1px solid #CBD5E1;
+        border-radius: 7px;
+        overflow: hidden;
+        margin-top: 4px;
+        background: #FFFFFF;
+    }
+    #areaRelatorio .equip-gear-col {
+        width: 34px;
+        background: #E8EEF5;
+        border-right: 1px solid #CBD5E1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #0369A1;
+        flex-shrink: 0;
+    }
+    #areaRelatorio .equip-gear-col svg {
+        width: 18px;
+        height: 18px;
+    }
+    #areaRelatorio .equip-summary-card table th {
+        background: #F1F5F9;
+        color: #1E293B;
+        font-weight: 800;
+        width: 44%;
+        text-align: left;
+        padding: 2.2px 8px;
+        font-size: 7.3pt;
+        border-left: none;
+    }
+    #areaRelatorio .equip-summary-card table td {
+        text-align: left;
+        padding: 2.2px 10px;
+        font-weight: 700;
+        color: #0F172A;
+        font-size: 7.5pt;
+        border-right: none;
+    }
+    #areaRelatorio .equip-summary-card table tr:first-child th,
+    #areaRelatorio .equip-summary-card table tr:first-child td { border-top: none; }
+    #areaRelatorio .equip-summary-card table tr:last-child th,
+    #areaRelatorio .equip-summary-card table tr:last-child td { border-bottom: none; }
+
+    /* Cards Coloridos da Página 2 (Níveis de Curto-Circuito) */
+    #areaRelatorio .cgrid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        margin: 2px 0 6px;
+    }
+    #areaRelatorio .kpi-card {
+        border-radius: 8px;
+        padding: 6px 10px;
+        border: 1.5px solid var(--bd);
+        background: var(--bg);
+        display: flex;
+        align-items: center;
+        gap: 9px;
+    }
+    #areaRelatorio .kpi-ico {
+        width: 26px;
+        height: 26px;
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.65);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--fg);
+        flex-shrink: 0;
+    }
+    #areaRelatorio .kpi-ico svg { width: 17px; height: 17px; }
+    #areaRelatorio .kpi-txt { flex: 1; text-align: center; }
+    #areaRelatorio .kpi-txt b {
+        display: block;
+        font-size: 6.7pt;
+        font-weight: 800;
+        color: #1E293B;
+        text-transform: uppercase;
+        letter-spacing: 0.01em;
+        margin-bottom: 1px;
+    }
+    #areaRelatorio .kpi-txt span {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11.5pt;
+        font-weight: 800;
+        color: #0F172A;
+    }
+
+    /* Tabelas da Página 2 */
+    #areaRelatorio .p2-tbl th {
+        background: #DCE6F1 !important;
+        color: #0F172A !important;
+        font-weight: 800;
+        padding: 4px 8px;
+        font-size: 7.8pt;
+    }
+    #areaRelatorio .p2-tbl td {
+        padding: 3.5px 8px;
+        font-size: 7.8pt;
+    }
+    #areaRelatorio .p2-tbl tbody tr:nth-child(even) td:not(.na) {
+        background: #F8FAFC;
+    }
+
+    /* Página 3 e 4: Coordenograma TCC */
+    #areaRelatorio .leg-pill-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 12px;
+        margin: 2px auto 5px;
+        padding: 4px 14px;
+        background: #F8FAFC;
+        border: 1px solid #CBD5E1;
+        border-radius: 999px;
+        font-size: 7.5pt;
+        font-weight: 700;
+        color: #1E293B;
+        width: fit-content;
+        max-width: 96%;
+    }
+    #areaRelatorio .leg-pill-bar > * {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+    }
+    #areaRelatorio .leg-pill-bar i {
+        width: 11px;
+        height: 11px;
+        border-radius: 3px;
+        display: inline-block;
+    }
+    #areaRelatorio .grafico {
+        text-align: center;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #areaRelatorio .grafico img {
+        max-width: 100%;
+        max-height: 138mm;
+        width: auto;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+        border: 1px solid #E2E8F0;
+        border-radius: 6px;
+    }
+    #areaRelatorio .graf-caption {
+        font-size: 6.8pt;
+        color: #475569;
+        text-align: right;
+        margin-top: 2px;
+        padding-right: 4px;
+    }
+
+    /* Rodapé Corporativo COPEL com Onda Laranja no Canto Direito */
+    #areaRelatorio .pg-footer {
+        position: relative;
+        height: 28px;
+        background: linear-gradient(90deg, #F1F5F9 0%, #E8EEF5 60%, #F1F5F9 100%);
+        border-top: 1px solid #CBD5E1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 14px;
+        font-size: 7.6pt;
+        color: #334155;
+        flex-shrink: 0;
+        overflow: hidden;
+    }
+    #areaRelatorio .pg-footer::before {
+        content: "";
+        position: absolute;
+        right: 0;
+        top: -8px;
+        width: 110px;
+        height: 14px;
+        background: linear-gradient(90deg, transparent 0%, #FF7A00 45%, #EA580C 100%);
+        clip-path: polygon(25% 100%, 100% 0, 100% 100%);
+    }
+    #areaRelatorio .ft-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-weight: 800;
+        color: #EA580C;
+        font-size: 8.5pt;
+        letter-spacing: 0.3px;
+    }
+    #areaRelatorio .ft-slogan {
+        font-weight: 600;
+        color: #334155;
+        font-size: 7.4pt;
+    }
+    #areaRelatorio .ft-page {
+        font-weight: 800;
+        color: #0F172A;
+        font-size: 7.6pt;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+    }
+    #areaRelatorio .ft-page::after {
+        content: "";
+        display: inline-block;
+        width: 2.5px;
+        height: 11px;
+        background: #FF6B00;
+        border-radius: 1px;
+    }
+
     </style>
     <style id="tailwind-embutido">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,menu,ol,ul,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.collapse{visibility:collapse}.fixed{position:fixed}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.mb-0{margin-bottom:0}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mr-1{margin-right:.25rem}.mr-1\.5{margin-right:.375rem}.mt-2{margin-top:.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-3{height:.75rem}.h-4{height:1rem}.h-\[calc\(100vh-140px\)\]{height:calc(100vh - 140px)}.min-h-0{min-height:0}.min-h-\[650px\]{min-height:650px}.w-1{width:.25rem}.w-16{width:4rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-20{width:5rem}.w-24{width:6rem}.w-3{width:.75rem}.w-4{width:1rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-1{-moz-column-gap:.25rem;column-gap:.25rem}.gap-y-1{row-gap:.25rem}.space-x-1>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.25rem*var(--tw-space-x-reverse));margin-left:calc(.25rem*(1 - var(--tw-space-x-reverse)))}.space-x-2>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.5rem*var(--tw-space-x-reverse));margin-left:calc(.5rem*(1 - var(--tw-space-x-reverse)))}.space-x-4>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem*var(--tw-space-x-reverse));margin-left:calc(1rem*(1 - var(--tw-space-x-reverse)))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.rounded-t-md{border-top-left-radius:.375rem;border-top-right-radius:.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0{padding-top:0;padding-bottom:0}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pb-2{padding-bottom:.5rem}.pb-2\.5{padding-bottom:.625rem}.pb-3{padding-bottom:.75rem}.pt-1{padding-top:.25rem}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.font-sans{font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11/var(--tw-text-opacity,1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246/var(--tw-text-opacity,1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.outline-none{outline:2px solid transparent;outline-offset:2px}.outline{outline-style:solid}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-0:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.disabled\:opacity-50:disabled{opacity:.5}@media (min-width:768px){.md\:w-1\/2{width:50%}.md\:flex-row{flex-direction:row}}@media (min-width:1024px){.lg\:w-96{width:24rem}.lg\:flex-row{flex-direction:row}}</style>
 </head>
 <body>
     <header>
         <div class="header-brand">
-            <img src="logo.png" alt="Logo" class="header-logo">
-            <div class="header-title">Coordenação e Seletividade</div>
+            <div class="header-orange-wedge">
+                <img src="logo.png" alt="COPEL" class="header-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex'">
+                <span class="header-logo-fallback" style="display:none">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z" opacity=".35"/><path d="M11 2l3 7h-6l3-7zm0 20l-3-7h6l-3 7zM2 11l7-3v6l-7-3zm20 0l-7 3V8l7 3z"/></svg>
+                    COPEL
+                </span>
+            </div>
+            <div class="header-titles">
+                <div class="header-title">Coordenação e Seletividade</div>
+                <div class="header-sub">Estudo de Proteção de Sobrecorrente &bull; Relatório Integrado</div>
+            </div>
         </div>
-        <span class="badge-sistema">COPEL DIS</span>
+        <div class="header-badges">
+            <span class="badge-update"><span class="pulse-dot"></span>Versão 2.0 &bull; Relatório PDF</span>
+            <span class="badge-sistema">COPEL DIS</span>
+        </div>
     </header>
 
     <div class="nav-tabs">
         <button class="tab-btn active" onclick="trocarAba('tabEntrada', this)">1. Rede e Curto-Circuito</button>
         <button class="tab-btn" onclick="trocarAba('tabSaida', this)">2. Memória de Cálculo</button>
         <button class="tab-btn" onclick="trocarAba('tabGrafico', this); carregarDadosParaGrafico();">3. Coordenograma TCC</button>
-        <button type="button" class="tab-btn btn-reset-top" onclick="resetarTudo()" title="Limpar todos os dados e voltar aos valores iniciais">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
-            Resetar
+        <button type="button" class="btn btn-secondary" onclick="resetarTudo()" style="margin-left:auto; padding:8px 16px; border-radius:999px; font-size:0.82rem; display:inline-flex; align-items:center; gap:6px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg> Resetar
         </button>
     </div>
 
@@ -469,7 +1547,9 @@
                 <button type="button" class="btn-add" style="margin-top: 10px;" onclick="adicionarTrafo()">+ Adicionar Novo Trafo</button>
             </div>
 
-            
+            <div class="btn-group">
+                <button type="button" class="btn" onclick="trocarAba('tabSaida', document.querySelectorAll('.tab-btn')[1])">Ver Memória de Cálculo &rarr;</button>
+            </div>
         </div>
 
         <!-- ABA 2: MEMÓRIA DE CÁLCULO -->
@@ -563,37 +1643,44 @@
                     </table>
                 </div>
             </div>
-            
+
+            <div class="btn-group">
+                <button type="button" class="btn btn-secondary" onclick="trocarAba('tabEntrada', document.querySelectorAll('.tab-btn')[0])">&larr; Ajustar Rede</button>
+                <button type="button" class="btn" onclick="trocarAba('tabGrafico', document.querySelectorAll('.tab-btn')[2]); carregarDadosParaGrafico();">Ir para Coordenograma TCC &rarr;</button>
+            </div>
         </div>
 
         <!-- ABA 3: COORDENOGRAMA TCC -->
         <div id="tabGrafico" class="tab-content">
             <div class="flex flex-col lg:flex-row gap-4 h-[calc(100vh-140px)] min-h-[650px]">
                 <aside class="w-full lg:w-96 bg-white border border-slate-200 rounded-lg flex flex-col shrink-0 overflow-y-auto shadow-sm">
-                    <div class="p-3 border-b border-slate-200 bg-slate-50">
-                        <h2 class="font-bold text-slate-700 mb-2 flex items-center text-xs uppercase tracking-wider">
+                    <div class="p-2.5 border-b border-slate-200 bg-slate-50">
+                        <h2 class="font-bold text-slate-700 mb-1.5 flex items-center text-xs uppercase tracking-wider">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap w-4 h-4 mr-1 text-amber-500"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> Níveis de Curto-Circuito (A)
                         </h2>
-                        <div class="grid grid-cols-2 gap-2 text-xs">
-                            <div>
-                                <label class="block text-slate-500 mb-0.5">Icc 3Ф Máx (A)</label>
-                                <input type="number" id="icc3fSim" value="0" step="any" onchange="atualizarEstudo()" class="w-full border border-slate-300 rounded px-2 py-1 font-mono text-slate-700">
+                        <div class="nv-grid">
+                            <div class="nv-item" style="--nv:#0284C7;--nv-bg:#E0F2FE" title="Fixo, vindo da aba 2: Icc 3Ф Max (Ponto A)">
+                                <span class="nv-lab">Icc 3Ф Máx (A)</span>
+                                <span id="nvIcc3f" class="nv-val">- A</span>
+                                <input type="hidden" id="icc3fSim" value="0">
                             </div>
-                            <div>
-                                <label class="block text-slate-500 mb-0.5">Icc FT Máx (A)</label>
-                                <input type="number" id="iccftMax" value="0" step="any" onchange="atualizarEstudo()" class="w-full border border-slate-300 rounded px-2 py-1 font-mono text-slate-700">
+                            <div class="nv-item" style="--nv:#EA580C;--nv-bg:#FFEDD5" title="Fixo, vindo da aba 2: Icc FT Simétrico (Ponto A)">
+                                <span class="nv-lab">Icc FT Máx (A)</span>
+                                <span id="nvIccFtMax" class="nv-val">- A</span>
+                                <input type="hidden" id="iccftMax" value="0">
                             </div>
-                            <div>
-                                <label class="block text-slate-500 mb-0.5">Icc FT Mín (A)</label>
-                                <input type="number" id="iccftMin" value="0" step="any" onchange="atualizarEstudo()" class="w-full border border-slate-300 rounded px-2 py-1 font-mono text-slate-700">
+                            <div class="nv-item" style="--nv:#16A34A;--nv-bg:#DCFCE7" title="Fixo, vindo da aba 2: Icc FT Min (Fim de Linha)">
+                                <span class="nv-lab">Icc FT Mín (A)</span>
+                                <span id="nvIccFtMin" class="nv-val">- A</span>
+                                <input type="hidden" id="iccftMin" value="0">
                             </div>
-                            <div>
-                                <label class="block text-slate-500 mb-0.5">I_Inrush Trafo (A)</label>
-                                <input type="number" id="inrushVal" value="0" step="any" onchange="atualizarEstudo()" class="w-full border border-slate-300 rounded px-2 py-1 font-mono text-slate-700">
+                            <div class="nv-item" style="--nv:#7C3AED;--nv-bg:#F3E8FF" title="Fixo, vindo da aba 2: Ponto de Inrush">
+                                <span class="nv-lab">I Inrush Trafo (A)</span>
+                                <span id="nvInrush" class="nv-val">- A</span>
+                                <input type="hidden" id="inrushVal" value="0">
                             </div>
                         </div>
-                        <p class="text-[10px] text-slate-500 mt-2">Icc 3Φ e FT máximas: Ponto A. Icc FT mín.: menor valor do alimentador. Inrush: da aba 2. Se o relé/elo estiver em outro ponto, edite os campos.</p>
-                        <button type="button" onclick="carregarDadosParaGrafico(true)" class="btn-importar" title="Atualiza os níveis de curto-circuito e o inrush com os valores calculados na aba 2 (substitui o que foi digitado)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Importar da aba 2</button>
+                        <button type="button" onclick="abrirModalRelatorio()" class="btn-importar" title="Gera o relatório completo (resumo do estudo, ajustes do relé e coordenograma) para imprimir ou salvar em PDF"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Gerar relatório / Imprimir</button>
                     </div>
 
                     <!-- Equipamentos de Proteção -->
@@ -688,6 +1775,29 @@
             </div>
         </div>
     </main>
+    <!-- MODAL DADOS DO RELATÓRIO -->
+    <div id="modalRelatorio" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center hidden p-4" style="z-index:1050" onclick="if(event.target===this)fecharModalRelatorio()">
+        <div class="modal-box-anim bg-white rounded-2xl shadow-2xl w-full max-w-xl text-slate-800 overflow-hidden" style="max-width:460px; border:1px solid #FED7AA">
+            <div class="rel-modal-head flex justify-between items-center">
+                <span class="font-extrabold text-sm tracking-wide flex items-center gap-2 text-white">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                    Dados do Relatório para Impressão / PDF
+                </span>
+                <button type="button" onclick="fecharModalRelatorio()" class="rel-close-btn font-bold text-lg px-2 rounded leading-none">&times;</button>
+            </div>
+            <div class="p-4" onkeydown="if(event.key==='Enter'){event.preventDefault();confirmarRelatorio();}">
+                <p class="text-xs text-slate-500 mb-3">Preencha os dados abaixo para identificação do estudo no relatório oficial (4 páginas em A4 paisagem).</p>
+                <label class="rel-field"><span>Número do protocolo (SS)</span><input type="text" id="relSS" value="" autocomplete="off" placeholder="Ex: 20263700354555"></label>
+                <label class="rel-field"><span>Identificação</span><input type="text" id="relIdent" value="" autocomplete="off" placeholder="Ex: Projeto : 02065/2025 ELETROPOSTO COPEL"></label>
+                <label class="rel-field"><span>Marca / modelo do relé</span><input type="text" id="relRele" value="" autocomplete="off" placeholder="Ex.: Pextron URPE 7104"></label>
+                <div class="rel-btns">
+                    <button type="button" class="btn btn-secondary" onclick="fecharModalRelatorio()">Cancelar</button>
+                    <button type="button" class="btn" onclick="confirmarRelatorio()">Gerar relatório</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- MODAL / JANELA AJUSTES DO RELÉ ENTRADA UC -->
     <div id="modalAjustesRele" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center hidden p-4" style="z-index:1000">
         <div class="modal-id bg-white rounded-2xl shadow-2xl w-full max-w-xl text-slate-800 font-sans text-xs overflow-hidden flex flex-col" style="--id:#06b6d4;--id-txt:#0E7490;--id-bg:#ECFEFF;--id-bd:#A5F3FC;max-height:calc(100vh - 2rem)">
@@ -1006,7 +2116,13 @@
         </div>
     </div>
     <footer>
-        <p>COPEL — Análise de Projetos da Medição | Módulo de Cálculo de Curto-Circuito & Coordenograma TCC</p>
+        <div class="app-footer-inner">
+            <span class="app-ft-brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z" opacity=".35"/><path d="M11 2l3 7h-6l3-7zm0 20l-3-7h6l-3 7zM2 11l7-3v6l-7-3zm20 0l-7 3V8l7 3z"/></svg>
+                COPEL &bull; Pura Energia
+            </span>
+            <p>Análise de Projetos da Medição | Módulo de Cálculo de Curto-Circuito &amp; Coordenograma TCC</p>
+        </div>
     </footer>
 
     <script>
@@ -1193,26 +2309,48 @@
 
             renderizarEntradas();
 
-            // Aba 3 / Ajustes
+            // Aba 3 / Ajustes (Fase e Neutro completos)
             document.getElementById('eloFusivelSel').value = "6K";
             document.getElementById('religadorIatf').value = 280;
             document.getElementById('religadorFmultFase').value = 0.28;
-            document.getElementById('religadorAddFase').value = 0.000;
+            document.getElementById('religadorAddFase').value = "0.000";
+            document.getElementById('religadorIatn').value = 25;
+            document.getElementById('religadorSefAtivo').checked = true;
+            document.getElementById('religadorSef').disabled = false;
+            document.getElementById('religadorSef').value = 25;
+            document.getElementById('religadorSefT').disabled = false;
+            document.getElementById('religadorSefT').value = "7.0";
+            document.getElementById('religadorFmultNeutro').value = "0.10";
+            document.getElementById('religadorAddNeutro').value = "0.300";
+
+            tcEscolhidoManualmente = false;
             document.getElementById('modalRelacaoTC').value = "200:5";
             document.getElementById('modalIatf').value = 60;
             document.getElementById('modalIaif').value = 600;
+            document.getElementById('modalBloqueadoInst').checked = false;
+            document.getElementById('modalTempInst').value = "0.00";
+            document.getElementById('modalChkTempDef').checked = false;
             document.getElementById('modalIdef').value = 10;
+            document.getElementById('modalTdef').value = "0.00";
             document.getElementById('modalTmsFase').value = 0.13;
+
             document.getElementById('modalIatn').value = 12.5;
             document.getElementById('modalIain').value = 120;
-            document.getElementById('modalTmsNeutro').value = 0.10;
+            document.getElementById('modalBloqueadoInstNeutro').checked = false;
+            document.getElementById('modalTempInstNeutro').value = "0.00";
+            document.getElementById('modalChkTempDefNeutro').checked = false;
+            document.getElementById('modalIdefNeutro').value = "5.00";
+            document.getElementById('modalTdefNeutro').value = "0.00";
+            document.getElementById('modalTmsNeutro').value = "0.10";
 
             // Curvas
             document.getElementById('religadorCurvaFase').value = 'C2';
+            document.getElementById('religadorCurvaNeutro').value = 'C1';
             document.getElementById('modalTipoCurva').value = 'EI';
             document.getElementById('modalTipoCurvaNeutro').value = 'NI';
-            ['religadorCurvaFase', 'modalTipoCurva', 'modalTipoCurvaNeutro'].forEach(atualizarRotuloCurva);
+            ['religadorCurvaFase', 'religadorCurvaNeutro', 'modalTipoCurva', 'modalTipoCurvaNeutro'].forEach(atualizarRotuloCurva);
 
+            limparDadosRelatorio();
             recalcular();
             carregarDadosParaGrafico(true);
             atualizarEstudo();
@@ -1708,25 +2846,37 @@
                 `;
             });
 
+            CALC = {
+                vBase, iNomTotal, valorInrush, iDemandaCorr,
+                iDemContr: dKW / (vOp * Math.sqrt(3)),
+                pontos: [{ nome: pInicialA, ic3f: ic3fA, ic3fass: ic3fA_ass, icft: icftA, icftass: icftA_ass, icftmin: icftMinA }]
+                    .concat(linhasTrecho.map(l => ({ nome: l.fin, ic3f: l.ic3f, ic3fass: l.ic3f_ass, icft: l.icft, icftass: l.icft_ass, icftmin: l.icftmin }))),
+                trafos: trafoCalculos.map(c => ({ ponto: c.pt, kva: c.kva, vbt: c.vbt, ic3fPrim: c.ic3f_sec_prim, icftPrim: c.icft_sec_prim, ic3fBT: c.ic3f_sec }))
+            };
             setTxt('sumMaxIc3fTrafo', `${maxIc3fTrafo.toFixed(1)} A`);
             setTxt('sumMaxIcftTrafo', `${maxIcftTrafo.toFixed(1)} A`);
             renderAvisosPontos(avisos);
+            try { sincronizarNiveis(); } catch (e) { console.error(e); }
         }
 
         // --- INTEGRAÇÃO E PRÉ-PREENCHIMENTO AUTOMÁTICO DA ABA 3 ---
         const editados = new Set();
+        let CALC = null;
 
-        function carregarDadosParaGrafico(forcar = false) {
-            const txt = id => { const v = parseFloat((document.getElementById(id)?.innerText || '').replace(',', '.')); return isNaN(v) ? null : v; };
-            const put = (id, v) => {
-                if (v === null || (!forcar && editados.has(id))) return;
-                document.getElementById(id).value = v.toFixed(1);
-                if (forcar) editados.delete(id);
-            };
-            put('icc3fSim', txt('sumIcc3fMax'));
-            put('iccftMax', txt('sumIccftSimetrico'));
-            put('iccftMin', txt('sumIccftMin'));
-            put('inrushVal', txt('sumInrush'));
+        // Níveis de curto-circuito da aba 3: valores fixos, sempre iguais aos da aba 2
+        function sincronizarNiveis() {
+            [['icc3fSim', 'nvIcc3f', 'sumIcc3fMax'], ['iccftMax', 'nvIccFtMax', 'sumIccftSimetrico'],
+             ['iccftMin', 'nvIccFtMin', 'sumIccftMin'], ['inrushVal', 'nvInrush', 'sumInrush']].forEach(([inp, disp, src]) => {
+                const v = parseFloat((document.getElementById(src)?.textContent || '').replace(',', '.'));
+                const ok = !isNaN(v);
+                const el = document.getElementById(inp);
+                if (el) el.value = ok ? v.toFixed(1) : 0;
+                setTxt(disp, ok ? v.toFixed(1).replace('.', ',') + ' A' : '- A');
+            });
+        }
+
+        function carregarDadosParaGrafico() {
+            sincronizarNiveis();
             atualizarEstudo();
         }
 
@@ -1749,10 +2899,26 @@
                 if (el.type === 'checkbox') el.checked = modalBackup[id];
                 else el.value = modalBackup[id];
             }
+            ['modalTipoCurva', 'modalTipoCurvaNeutro', 'religadorCurvaFase', 'religadorCurvaNeutro'].forEach(atualizarRotuloCurva);
+            document.getElementById('modalRelacaoTC')?.addEventListener('change', () => { tcEscolhidoManualmente = true; });
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape') {
+                    if (!document.getElementById('modalCurvas').classList.contains('hidden')) fecharPickerCurva();
+                    else if (!document.getElementById('modalRelatorio').classList.contains('hidden')) fecharModalRelatorio();
+                    else if (!document.getElementById('modalAjustesRele').classList.contains('hidden')) fecharModalAjustes();
+                    else if (!document.getElementById('modalAjustesReligador').classList.contains('hidden')) fecharModalReligador();
+                }
+            });
+            const sefChk = document.getElementById('religadorSefAtivo');
+            if (sefChk) {
+                document.getElementById('religadorSef').disabled = !sefChk.checked;
+                document.getElementById('religadorSefT').disabled = !sefChk.checked;
+            }
             atualizarEstudo();
         }
 
-        // --- PRÉ-SELEÇÃO INTELIGENTE DO TC ---
+        // --- PRÉ-SELEÇÃO INTELIGENTE DO TC (preserva escolha manual do usuário) ---
+        let tcEscolhidoManualmente = false;
         function sugerirRelacaoTC() {
             const valStr = document.getElementById('sumMinRelacaoTC')?.innerText || '0';
             const minTc = parseFloat(valStr.replace(',', '.')) || 0;
@@ -1764,14 +2930,15 @@
         }
 
         function abrirModalAjustes() {
-            backupModal();
-            
-            // Auto seleciona o TC baseado no cálculo da aba 2
-            const tcSugerido = sugerirRelacaoTC();
-            const tcSel = document.getElementById('modalRelacaoTC');
-            if (Array.from(tcSel.options).some(o => o.value === tcSugerido)) {
-                tcSel.value = tcSugerido;
+            // Só pré-seleciona automaticamente se o usuário ainda não escolheu manualmente um TC
+            if (!tcEscolhidoManualmente) {
+                const tcSugerido = sugerirRelacaoTC();
+                const tcSel = document.getElementById('modalRelacaoTC');
+                if (tcSel && Array.from(tcSel.options).some(o => o.value === tcSugerido)) {
+                    tcSel.value = tcSugerido;
+                }
             }
+            backupModal();
 
             alternarAbaModal('fase');
             document.getElementById('modalAjustesRele').classList.remove('hidden');
@@ -2570,7 +3737,7 @@
                 if (t === null) add('vermelho', REGRA[3], 'Relé não atua na Icc3φ da baixa tensão', 'Iatf = ' + f(iAtf) + ' A está acima da Icc3φ da BT (' + f(iBT3) + ' A).');
                 else if (t > 0.3) add('vermelho', REGRA[3], 'Tempo acima de 0,3 s na Icc3φ da BT', 'Em ' + f(iBT3) + ' A o relé de fase atua em ' + ft(t) + '; o máximo é 0,3 s.');
             }
-            if (unico && !R.blq !== undefined) {
+            if (unico) {
                 const IEC = { EI: [80, 2], MI: [13.5, 1], NI: [0.14, 0.02] }[R.curva];
                 if (IEC && inrush > 0 && iAtf > 0) {
                     const M = inrush / iAtf, tMin = 0.1 * (1 + MRG_INRUSH_PCT / 100);
@@ -2660,17 +3827,396 @@
                 : '<div class="val-ok">Todos os ajustes atendem aos critérios técnicos da COPEL.</div>';
         }
 
+        // ===== RELATÓRIO / IMPRESSÃO =====
+        let dadosRelatorio = { ss: '', ident: '', rele: '' };
+        try { localStorage.removeItem('dadosRelatorio'); } catch (e) {}
+
+        function limparDadosRelatorio() {
+            dadosRelatorio = { ss: '', ident: '', rele: '' };
+            ['relSS', 'relIdent', 'relRele'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.value = '';
+            });
+        }
+
+        function abrirModalRelatorio() {
+            document.getElementById('relSS').value = dadosRelatorio.ss;
+            document.getElementById('relIdent').value = dadosRelatorio.ident;
+            document.getElementById('relRele').value = dadosRelatorio.rele;
+            document.getElementById('modalRelatorio').classList.remove('hidden');
+            setTimeout(() => document.getElementById('relSS').focus(), 50);
+        }
+        function fecharModalRelatorio() { document.getElementById('modalRelatorio').classList.add('hidden'); }
+
+        function confirmarRelatorio() {
+            dadosRelatorio = {
+                ss: document.getElementById('relSS').value.trim(),
+                ident: document.getElementById('relIdent').value.trim(),
+                rele: document.getElementById('relRele').value.trim()
+            };
+            fecharModalRelatorio();
+            gerarRelatorio();
+        }
+
+        // Captura o coordenograma (Fase e Neutro) em alta resolução, sem alterar o que o usuário vê
+        function capturarGraficos() {
+            const selFN = document.getElementById('modoFN'), orig = selFN.value;
+            const tabG = document.getElementById('tabGrafico'), estavaOculta = !tabG.classList.contains('active');
+            const canvas = document.getElementById('tccCanvas'), box = canvas.parentNode;
+            const bk = box.style.cssText, out = {};
+            try {
+                if (estavaOculta) { tabG.style.display = 'block'; tabG.style.visibility = 'hidden'; tabG.style.position = 'fixed'; tabG.style.left = '-9999px'; }
+                box.style.flex = 'none'; box.style.width = '1200px'; box.style.height = '700px';
+                ['F', 'N'].forEach(m => {
+                    selFN.value = m;
+                    renderizarGrafico();
+                    if (tccChart) {
+                        tccChart.$cur = null;
+                        if (typeof tccChart.resize === 'function') tccChart.resize(1200, 700);
+                        else if (typeof tccChart._redimensionar === 'function') tccChart._redimensionar();
+                        tccChart.update();
+                    }
+                    // Garante fundo branco sólido na exportação PNG
+                    const tmp = document.createElement('canvas');
+                    tmp.width = canvas.width; tmp.height = canvas.height;
+                    const tctx = tmp.getContext('2d');
+                    tctx.fillStyle = '#FFFFFF';
+                    tctx.fillRect(0, 0, tmp.width, tmp.height);
+                    tctx.drawImage(canvas, 0, 0);
+                    out[m] = { img: tmp.toDataURL('image/png'), leg: document.getElementById('legendaTCC').innerHTML };
+                });
+            } finally {
+                box.style.cssText = bk;
+                if (estavaOculta) { tabG.style.display = ''; tabG.style.visibility = ''; tabG.style.position = ''; tabG.style.left = ''; }
+                selFN.value = orig;
+                atualizarEstudo();
+                if (tccChart && typeof tccChart.resize === 'function') tccChart.resize();
+            }
+            return out;
+        }
+
+        const TITULO_PADRAO = document.title || 'Coordenação e Seletividade';
+
+        function gerarNomeArquivoPDF() {
+            const ident = (dadosRelatorio.ident || '').trim();
+            const ss = (dadosRelatorio.ss || '').trim();
+            const bruto = ident || (ss ? 'SS ' + ss : '');
+            if (!bruto) return '';
+            return bruto
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .replace(/[^a-zA-Z0-9\s]+/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function acionarImpressaoComNome() {
+            const nomeLimpo = gerarNomeArquivoPDF();
+            if (nomeLimpo) document.title = nomeLimpo;
+            window.print();
+        }
+
+        function gerarRelatorio() {
+            sincronizarNiveis();
+            let imgs = {};
+            try { imgs = capturarGraficos(); } catch (e) { console.error(e); }
+            let area = document.getElementById('areaRelatorio');
+            if (!area) { area = document.createElement('div'); area.id = 'areaRelatorio'; document.body.appendChild(area); }
+            area.innerHTML = montarRelatorio(imgs);
+            const tagImgs = Array.from(area.querySelectorAll('img')).filter(im => im.src && !im.complete);
+            if (!tagImgs.length) {
+                setTimeout(acionarImpressaoComNome, 180);
+            } else {
+                let rest = tagImgs.length, disparou = false;
+                const done = () => { if (!disparou && --rest <= 0) { disparou = true; setTimeout(acionarImpressaoComNome, 100); } };
+                tagImgs.forEach(im => { im.onload = done; im.onerror = done; });
+                setTimeout(() => { if (!disparou) { disparou = true; acionarImpressaoComNome(); } }, 800);
+            }
+        }
+        window.addEventListener('afterprint', () => {
+            const a = document.getElementById('areaRelatorio');
+            if (a) a.innerHTML = '';
+            document.title = TITULO_PADRAO;
+        });
+
+        function montarRelatorio(imgs) {
+            const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+            const n1 = v => (v === null || v === undefined || isNaN(v)) ? '—' : Number(v).toFixed(1).replace('.', ',');
+            const n2 = v => (v === null || v === undefined || isNaN(v)) ? '—' : Number(v).toFixed(2).replace('.', ',');
+            const nx = v => (v === null || v === undefined || isNaN(v)) ? '—' : String(+Number(v).toFixed(3)).replace('.', ',');
+            const d = dadosRelatorio, C = CALC || { pontos: [], trafos: [] };
+            const agora = new Date();
+            const dataTxt = agora.toLocaleDateString('pt-BR') + ' - ' + agora.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+            const dash = t => (t && String(t).trim()) ? esc(t) : '—';
+
+            const icoCopel = `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z" opacity=".35"/><path d="M11 2l3 7h-6l3-7zm0 20l-3-7h6l-3 7zM2 11l7-3v6l-7-3zm20 0l-7 3V8l7 3z"/></svg>`;
+            const icoDoc = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`;
+            const icoWave = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>`;
+            const icoBolt = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`;
+            const icoRelay = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="3"/><line x1="8" y1="6" x2="16" y2="6"/></svg>`;
+            const icoGear = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>`;
+            const icoChart = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 8c2 6 6 9 13 10"/></svg>`;
+
+            const paginasGraf = ['F', 'N'].filter(m => !!imgs[m]);
+            const totalPgs = 2 + paginasGraf.length;
+
+            const cabPrincipal = `
+                <div class="hd-banner">
+                    <div class="hd-orange-accent"></div>
+                    <div class="hd-orange-wedge">
+                        <div class="hd-logo-wrap">
+                            <img src="logo.png" class="hd-logo-img" alt="COPEL" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex'">
+                            <span class="hd-logo-fallback" style="display:none">${icoCopel} COPEL</span>
+                        </div>
+                    </div>
+                    <div class="hd-title">Relatório do Estudo de Proteção de Sobrecorrente</div>
+                    <div class="hd-date">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        <span>${dataTxt}</span>
+                    </div>
+                </div>`;
+
+            const rodape = (numPg) => `
+                <div class="pg-footer">
+                    <span class="ft-brand">${icoCopel} COPEL</span>
+                    <span class="ft-slogan">Pura Energia</span>
+                    <span class="ft-page">Página ${numPg} de ${totalPgs}</span>
+                </div>`;
+
+            // ---- leitura dos ajustes ----
+            const tcTxt = sel('modalRelacaoTC') || '—';
+            const tcSec = parseFloat((tcTxt.split(':')[1] || '5')) || 5;
+            const nomeCurva = id => { const v = sel(id); return v ? (v + ' - IEC') : '—'; };
+            const textoCurva = id => { const e = document.getElementById(id); return e && e.selectedIndex >= 0 ? e.options[e.selectedIndex].text : '—'; };
+            const rele = N => {
+                const R = lerRele(N);
+                return {
+                    ip: R.Ip, tms: num(N ? 'modalTmsNeutro' : 'modalTmsFase'), curva: nomeCurva(N ? 'modalTipoCurvaNeutro' : 'modalTipoCurva'),
+                    curvaLonga: textoCurva(N ? 'modalTipoCurvaNeutro' : 'modalTipoCurva'),
+                    ipRaw: num(N ? 'modalIatn' : 'modalIatf'),
+                    inst: R.inst, instRaw: num(N ? 'modalIain' : 'modalIaif'), blq: R.blq, tInst: R.tInst,
+                    defOn: R.defOn, defI: R.defI, defIraw: num(N ? 'modalIdefNeutro' : 'modalIdef'), defT: R.defT
+                };
+            };
+            const RF = rele(false), RN = rele(true);
+
+            // ---- página 1: planilha de resumo ----
+            const vb = C.vBase ? n1(C.vBase) : '—';
+            const linhas = [];
+            const pontos = C.pontos || [];
+            const achaPonto = nome => pontos.find(p => normPonto(p.nome) === normPonto(nome)) || pontos[0];
+            const celPrim = p => `<td>${n1(p.ic3f)}</td><td class="na">—</td><td>${n1(p.icft)}</td><td class="na">—</td><td>${n1(p.icftmin)}</td>`;
+            pontos.forEach(p => {
+                const trs = (C.trafos || []).filter(t => achaPonto(t.ponto) === p);
+                if (!trs.length) {
+                    linhas.push(`<tr><td class="k">${esc(p.nome)}</td><td></td>${celPrim(p)}<td></td><td></td><td></td><td></td></tr>`);
+                } else {
+                    trs.forEach(t => linhas.push(`<tr><td class="k">${esc(p.nome)}</td><td>${nx(t.kva)}</td>${celPrim(p)}<td>${n1(t.ic3fPrim)}</td><td>${n1(t.icftPrim)}</td><td>${n1(t.ic3fBT)}</td><td>—</td></tr>`));
+                }
+            });
+            while (linhas.length < 5) linhas.push('<tr><td>&nbsp;</td>' + '<td></td>'.repeat(10) + '</tr>');
+
+            const tempo = (on, v) => on ? n2(v) : '—';
+            const celAmp = R => `
+                <td>${n1(R.ip)}</td><td class="na">—</td>
+                <td>${R.defOn ? n1(R.defI) : '—'}</td><td class="na">—</td>
+                <td>${R.blq ? 'Bloq.' : n1(R.inst)}</td><td class="na">—</td>`;
+            const celRele = R => `
+                <td>${n1(R.ipRaw)}</td><td>${nx(R.tms)} - ${R.curva}</td>
+                <td>${R.defOn ? n1(R.defIraw) : '—'}</td><td>${tempo(R.defOn, R.defT)}</td>
+                <td>${R.blq ? 'Bloq.' : n1(R.instRaw)}</td><td>${R.blq ? '—' : n2(R.tInst)}</td>`;
+            const eloTxt = (document.getElementById('eloFusivelSel')?.selectedOptions[0]?.text) || '—';
+
+            const pg1 = `<div class="pg">${cabPrincipal}
+                <div class="pg-body has-hd">
+                    <div class="sec-banner">${icoDoc}<span>RESUMO COM DADOS DO ESTUDO DE PROTEÇÃO</span></div>
+
+                    <div class="tbl-wrap id-box">
+                        <table>
+                            <tr><th class="l">PROTOCOLO (SS):</th><td class="l">${dash(d.ss)}</td></tr>
+                            <tr><th class="l">CONSUMIDOR:</th><td class="l">${dash(d.ident)}</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="tbl-wrap">
+                        <table class="zebra">
+                            <thead>
+                                <tr>
+                                    <th class="th-soft" rowspan="3" style="width:7%">PONTO</th>
+                                    <th class="th-soft" rowspan="3" style="width:9%">Transf. (kVA)</th>
+                                    <th class="th-navy" colspan="5">PRIMÁRIO<br><span style="font-weight:500;font-size:6.8pt">Vbase = ${vb} [kV]</span></th>
+                                    <th class="th-navy" colspan="2">SECUNDÁRIO<br><span style="font-weight:500;font-size:6.8pt">Refletido ao primário</span></th>
+                                    <th class="th-navy" colspan="2">Tensão Sec.</th>
+                                </tr>
+                                <tr>
+                                    <th class="th-sub" rowspan="2">Icc3Φ simét</th>
+                                    <th class="th-sub" colspan="2">Icc1Φ simét</th>
+                                    <th class="th-sub" colspan="2">Icc1Φ min</th>
+                                    <th class="th-sub" rowspan="2">Icc3Φ simét</th>
+                                    <th class="th-sub" rowspan="2">Icc1Φ simét</th>
+                                    <th class="th-sub" rowspan="2">Icc3Φ simét.</th>
+                                    <th class="th-sub" rowspan="2">Icc1Φ simét</th>
+                                </tr>
+                                <tr>
+                                    <th class="th-sub">Copel</th><th class="th-sub">Cliente</th>
+                                    <th class="th-sub">Copel</th><th class="th-sub">Cliente</th>
+                                </tr>
+                            </thead>
+                            <tbody>${linhas.join('')}</tbody>
+                        </table>
+                    </div>
+
+                    <div class="info-note"><span class="info-dot">i</span><span>Correntes em ampères. Colunas “Cliente” preenchidas com o estudo; colunas “Copel” reservadas à conferência da concessionária.</span></div>
+
+                    <div class="metrics-row">
+                        <div class="metric-box">
+                            <div class="metric-line"><span class="metric-lbl">${icoBolt} I magnetização (A):</span><span class="metric-val">${n1(C.valorInrush)}</span></div>
+                            <div class="metric-line"><span class="metric-lbl">${icoWave} Inominal (A):</span><span class="metric-val">${n1(C.iNomTotal)}</span></div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-line"><span class="metric-lbl">${icoBolt} I demanda contratada (A):</span><span class="metric-val">${n1(C.iDemContr)}</span></div>
+                            <div class="metric-line"><span class="metric-lbl">${icoDoc} 1,3 × I demanda / 0,92 (A):</span><span class="metric-val">${n1(C.iDemandaCorr)}</span></div>
+                        </div>
+                    </div>
+
+                    <div class="tbl-wrap">
+                        <table class="relay-tbl">
+                            <thead>
+                                <tr>
+                                    <th class="th-soft" style="width:9.5%"></th>
+                                    <th class="th-navy">Temporizado<br>Fase<br>I &gt;</th>
+                                    <th class="th-navy">Ajuste e Tipo de<br>Curva Temporizado<br>Fase</th>
+                                    <th class="th-navy">Ajuste de<br>Tempo<br>Definido Fase</th>
+                                    <th class="th-navy">Tempo<br>Definido [s]<br>Fase</th>
+                                    <th class="th-navy">Instantâneo<br>Fase<br>I &gt;&gt;</th>
+                                    <th class="th-navy">Tempo<br>Instantâneo<br>Fase</th>
+                                    <th class="th-navy">Temporizado<br>Neutro<br>IN &gt;</th>
+                                    <th class="th-navy">Ajuste e Tipo de<br>Curva Temporizado<br>Neutro</th>
+                                    <th class="th-navy">Ajuste de<br>Tempo<br>Definido Neutro</th>
+                                    <th class="th-navy">Tempo<br>Definido [s]<br>Neutro</th>
+                                    <th class="th-navy">Instantâneo<br>Neutro<br>IN &gt;&gt;</th>
+                                    <th class="th-navy">Tempo<br>Instantâneo<br>Neutro</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="lab">VALORES EM<br>AMPÈRES</td>${celAmp(RF)}${celAmp(RN)}</tr>
+                                <tr><td class="lab">AJUSTES NO<br>RELÉ</td>${celRele(RF)}${celRele(RN)}</tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="equip-summary-card">
+                        <div class="equip-gear-col">${icoGear}</div>
+                        <table>
+                            <tr><th>ELO FUSÍVEL</th><td>${esc(eloTxt)}</td></tr>
+                            <tr><th>RTC</th><td>${esc(tcTxt)}</td></tr>
+                            <tr><th>RELÉ</th><td>${dash(d.rele)}</td></tr>
+                            <tr><th>Corrente nominal do Relé</th><td>${nx(tcSec)} A</td></tr>
+                        </table>
+                    </div>
+                </div>
+                ${rodape(1)}
+            </div>`;
+
+            // ---- página 2: ajustes detalhados ----
+            const relB = (R) => ({
+                ip: `${n1(R.ipRaw)} A`, curva: R.curvaLonga, tms: nx(R.tms),
+                inst: R.blq ? 'Bloqueado' : `${n1(R.instRaw)} A`, tInst: R.blq ? '—' : `${n2(R.tInst)} s`,
+                def: R.defOn ? `${n1(R.defIraw)} A / ${n2(R.defT)} s` : 'Desabilitado'
+            });
+            const AF = relB(RF), AN = relB(RN);
+            const G = N => lerReligador(N);
+            const GF = G(false), GN = G(true);
+            const nomeCurvaRel = N => sel(N ? 'religadorCurvaNeutro' : 'religadorCurvaFase') || '—';
+
+            const niv = [
+                ['ICC 3Φ MÁX (PONTO A)', 'icc3fSim', '#0284C7', '#93C5FD', '#E0F2FE'],
+                ['ICC FT MÁX (PONTO A)', 'iccftMax', '#EA580C', '#FDBA74', '#FFEDD5'],
+                ['ICC FT MÍN (FIM DE LINHA)', 'iccftMin', '#16A34A', '#86EFAC', '#DCFCE7'],
+                ['I INRUSH DO TRANSFORMADOR', 'inrushVal', '#7C3AED', '#C4B5FD', '#F3E8FF']
+            ].map(([t, id, fg, bd, bg]) => `
+                <div class="kpi-card" style="--fg:${fg};--bd:${bd};--bg:${bg}">
+                    <div class="kpi-ico">${icoWave}</div>
+                    <div class="kpi-txt"><b>${t}</b><span>${n1(num(id))} A</span></div>
+                </div>`).join('');
+
+            const pg2 = `<div class="pg">
+                <div class="pg-body">
+                    <div class="sec-banner">${icoDoc}<span>AJUSTES DOS EQUIPAMENTOS DE PROTEÇÃO</span></div>
+
+                    <div class="sub-head"><span class="pill-bar"></span><span>Níveis de curto-circuito considerados</span></div>
+                    <div class="cgrid">${niv}</div>
+
+                    <div class="sub-head">${icoRelay}<span>Relé de entrada da UC — ${dash(d.rele)}</span></div>
+                    <div class="tbl-wrap">
+                        <table class="p2-tbl">
+                            <thead>
+                                <tr><th class="l" style="width:36%">Parâmetro</th><th style="width:32%">Fase</th><th style="width:32%">Neutro</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="l">Relação do TC (RTC)</td><td colspan="2"><b>${esc(tcTxt)}</b></td></tr>
+                                <tr><td class="l">Corrente de atuação temporizada (I&gt; / IN&gt;)</td><td><b>${AF.ip}</b></td><td><b>${AN.ip}</b></td></tr>
+                                <tr><td class="l">Tipo de curva</td><td>${esc(AF.curva)}</td><td>${esc(AN.curva)}</td></tr>
+                                <tr><td class="l">Curva / dial de tempo (TMS)</td><td><b>${AF.tms}</b></td><td><b>${AN.tms}</b></td></tr>
+                                <tr><td class="l">Tempo definido (corrente / tempo)</td><td>${AF.def}</td><td>${AN.def}</td></tr>
+                                <tr><td class="l">Instantâneo (I&gt;&gt; / IN&gt;&gt;)</td><td><b>${AF.inst}</b></td><td><b>${AN.inst}</b></td></tr>
+                                <tr><td class="l">Tempo do instantâneo</td><td>${AF.tInst}</td><td>${AN.tInst}</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="sub-head orange">${icoRelay}<span>Religador COPEL (equipamento de montante)</span></div>
+                    <div class="tbl-wrap">
+                        <table class="p2-tbl">
+                            <thead>
+                                <tr><th class="l" style="width:36%">Parâmetro</th><th style="width:32%">Fase</th><th style="width:32%">Neutro</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="l">Corrente de atuação (A)</td><td><b>${n1(GF.Ip)}</b></td><td><b>${n1(GN.Ip)}</b></td></tr>
+                                <tr><td class="l">Curva</td><td>${esc(nomeCurvaRel(false))}</td><td>${esc(nomeCurvaRel(true))}</td></tr>
+                                <tr><td class="l">Multiplicador de tempo</td><td>${nx(GF.fm)}</td><td>${nx(GN.fm)}</td></tr>
+                                <tr><td class="l">Adicional de tempo (s)</td><td>${nx(GF.add)}</td><td>${nx(GN.add)}</td></tr>
+                                <tr><td class="l">Sensibilidade de terra (SEF)</td><td class="na">—</td><td><b>${GN.sefOn ? `${n1(GN.sef)} A / ${n1(GN.sefT)} s` : 'Desabilitada'}</b></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="sub-head orange"><span class="pill-bar"></span><span>Elo fusível</span></div>
+                    <div class="tbl-wrap" style="width:50%">
+                        <table class="p2-tbl">
+                            <tr><th class="l" style="width:55%">Elo fusível da derivação</th><td class="l"><b>${esc(eloTxt)}</b></td></tr>
+                        </table>
+                    </div>
+                </div>
+                ${rodape(2)}
+            </div>`;
+
+            // ---- páginas 3 e 4: coordenograma ----
+            const legLimpa = h => (h || '').replace(/<button/g, '<span').replace(/<\/button>/g, '</span>');
+            let idxPg = 3;
+            const pgGraf = (m, tit) => imgs[m] ? `<div class="pg">
+                <div class="pg-body">
+                    <div class="sec-banner">${icoChart}<span>COORDENOGRAMA TCC — ${tit.toUpperCase()}</span></div>
+                    <div class="leg-pill-bar">${legLimpa(imgs[m].leg)}</div>
+                    <div class="grafico"><img src="${imgs[m].img}" alt="Coordenograma ${tit}"></div>
+                    <div class="graf-caption">Coordenograma tempo × corrente — elementos de ${tit.toLowerCase()}</div>
+                </div>
+                ${rodape(idxPg++)}
+            </div>` : '';
+
+            return pg1 + pg2 + pgGraf('F', 'Fase') + pgGraf('N', 'Neutro');
+        }
+
         function atualizarEstudo() {
             renderizarGrafico();
             try { validarCriteriosCopel(); } catch (e) { console.error(e); }
         }
 
         window.onload = function() {
+            limparDadosRelatorio();
             renderizarEntradas();
             recalcular();
             ['modalTipoCurva', 'modalTipoCurvaNeutro', 'religadorCurvaFase', 'religadorCurvaNeutro'].forEach(atualizarRotuloCurva);
-            ['icc3fSim', 'iccftMax', 'iccftMin', 'inrushVal'].forEach(id =>
-                document.getElementById(id)?.addEventListener('input', () => editados.add(id)));
             const revalidar = () => { try { validarCriteriosCopel(); } catch (e) { console.error(e); } };
             ['#tabGrafico', '#modalAjustesRele', '#modalAjustesReligador'].forEach(s =>
                 document.querySelectorAll(s + ' input, ' + s + ' select').forEach(el => { el.addEventListener('input', revalidar); el.addEventListener('change', revalidar); }));
